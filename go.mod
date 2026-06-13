@@ -7,7 +7,7 @@ toolchain go1.26.0
 require (
 	github.com/alecthomas/chroma/v2 v2.24.1
 	github.com/charmbracelet/x/ansi v0.11.7
-	golang.org/x/term v0.43.0
+	golang.org/x/term v0.44.0
 )
 
 require (
@@ -16,5 +16,5 @@ require (
 	github.com/dlclark/regexp2 v1.12.0 // indirect
 	github.com/lucasb-eyer/go-colorful v1.4.0 // indirect
 	github.com/mattn/go-runewidth v0.0.23 // indirect
-	golang.org/x/sys v0.44.0 // indirect
+	golang.org/x/sys v0.46.0 // indirect
 )
